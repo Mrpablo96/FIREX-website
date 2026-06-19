@@ -1,0 +1,4 @@
+//inhrient  example: 
+#include<iostream> 
+
+
